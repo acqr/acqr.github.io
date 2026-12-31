@@ -1,0 +1,22 @@
+window.MANDELBROT_LOCATIONS = [
+  { name: "Deep Seahorse", re: -0.743643887037151, im: 0.13182590420533, minZoom: 0.056, maxZoom: 50650 },
+  { name: "aurora 0.2501131657256144", re: 0.2501131657256144, im: -0.000001918471007237889, minZoom: 0.8, maxZoom: 5060 },
+  { name: "Aurora Seahorse 1", re: -0.7438610457828938, im: 0.13191907440987982, minZoom: 1, maxZoom: 40650 },
+  { name: "Aurora Seahorse 2", re: -0.7450566564058324, im: 0.13521978812814023, minZoom: 0.36, maxZoom: 99 },
+  { name: "Aurora Valley 3", re: 0.05763620944891879, im: 0.6564623318744588, minZoom: 0.1, maxZoom: 50650 },
+  { name: "Aurora Needle 4", re: -1.3745845815029338, im: 0.04194381302632338, minZoom: 1, maxZoom: 50650 },
+  { name: "Aurora Spiral 5", re: 0.4028761229471773, im: 0.24005686900270942, minZoom: 0.3, maxZoom: 5050 },
+  { name: "Seahorse Valley", re: -0.745, im: 0.113, minZoom: 1, maxZoom: 50650 },
+  { name: "Elephant Valley", re: 0.2825, im: 0.010, minZoom: 0.1, maxZoom: 550650 },
+  { name: "Mini Mandelbrot", re: -1.7497, im: 0.000, minZoom: 1, maxZoom: 650650 },
+  { name: "Seahorse Horn", re: -1.25066, im: 0.02012, minZoom: 1, maxZoom: 30650 },
+  { name: "Misiurewicz Spiral", re: -0.77568377, im: 0.13646737, minZoom: 1, maxZoom: 950650 },
+  { name: "Seahorse South", re: -0.743030, im: -0.126433, minZoom: 1, maxZoom: 450650 },
+  { name: "Elephant Deep", re: 0.277732, im: -0.007345, minZoom: 1, maxZoom: 6544350650 },
+  { name: "Satellite Mini", re: -1.768778833, im: 0.001738996, minZoom: 10, maxZoom: 99450650 },
+  { name: "Elephant East", re: 0.2925755, im: -0.0149977, minZoom: 0.3, maxZoom: 5602 },
+  { name: "Spiral Arm North", re: -0.745, im: 0.150, minZoom: 1, maxZoom: 50650 },
+  { name: "Mini West", re: -1.500, im: 0.000, minZoom: 1, maxZoom: 150650 },
+   { name: "-1.8621", re: -1.8621654427791137, im: 0, minZoom: 0.1, maxZoom: 44440650 },
+  { name: "-0.577759", re: -0.7453012980497367, im: 0.11298633402919037, minZoom: 0.1, maxZoom: 40050 }
+];
